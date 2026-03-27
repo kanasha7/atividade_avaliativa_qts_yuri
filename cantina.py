@@ -10,3 +10,4 @@ def validar_pedido(item, quantidade, valor_unitario):
     if valor_unitario < 0:
         return "Pedido inválido"
     return "Pedido válido"
+#CODIGO CORRIGIDO
