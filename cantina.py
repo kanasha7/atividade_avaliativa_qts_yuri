@@ -7,6 +7,6 @@ def validar_pedido(item, quantidade, valor_unitario):
         return "Pedido inválido"
     if quantidade <= 0:
         return "Pedido inválido"
-    if valor_unitario <= 0:
+    if valor_unitario < 0:
         return "Pedido inválido"
     return "Pedido válido"
