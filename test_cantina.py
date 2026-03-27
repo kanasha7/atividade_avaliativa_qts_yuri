@@ -12,3 +12,15 @@ def test_validar_pedido_valido():
 
 def test_validar_pedido_sem_item():
     assert validar_pedido("", 1, 3.0) == "Pedido inválido"
+
+def test_calcular_total_grande():
+    assert calcular_total(10, 1.50) == 15.0
+
+
+def test_validar_quantidade_zero():
+    assert validar_pedido("Salgado", 0, 2.0) == "Pedido inválido"
+
+
+@pytest.mark.xfail  # TESTE COM FALHA PROPOSITAL
+def test_validar_preco_negativo():
+    assert validar_pedido("Refrigerante", 2, -1.50) == "Pedido válido"
